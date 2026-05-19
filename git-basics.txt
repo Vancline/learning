@@ -1,0 +1,51 @@
+Git Basics
+
+1. Install Git
+   - Download from https://git-scm.com/
+   - Configure your name and email:
+     git config --global user.name "Your Name"
+     git config --global user.email "you@example.com"
+
+2. Create a repository
+   - Start a new repo:
+     git init
+   - Clone an existing repo:
+     git clone <url>
+
+3. Check status
+   - See changed files:
+     git status
+
+4. Stage changes
+   - Add files to the next commit:
+     git add <file>
+     git add .
+
+5. Commit changes
+   - Save a snapshot:
+     git commit -m "Meaningful message"
+
+6. View history
+   - Show commit history:
+     git log
+
+7. Branching
+   - Create a branch:
+     git branch <branch-name>
+   - Switch branch:
+     git switch <branch-name>
+   - Merge branch:
+     git merge <branch-name>
+
+8. Sharing with remote
+   - Add remote repo:
+     git remote add origin <url>
+   - Push changes:
+     git push origin <branch-name>
+   - Fetch updates:
+     git pull
+
+9. Helpful tips
+   - Use `git diff` to review changes.
+   - Use `git status` often.
+   - Write clear commit messages.
